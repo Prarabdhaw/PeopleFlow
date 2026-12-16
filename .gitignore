@@ -1,0 +1,37 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset - keep large raw data out of Git
+dataset/raw_videos/*
+dataset/frames/*
+dataset/annotations/*
+
+# Models
+models/*.pkl
+models/*.joblib
+models/*.pth
+models/*.pt
+models/*.h5
+models/*.keras
+
+# Outputs
+outputs/*
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
