@@ -13,6 +13,7 @@ env/
 dataset/raw_videos/*
 dataset/frames/*
 dataset/annotations/*
+dataset/metadata/*
 
 # Models
 models/*.pkl
@@ -35,3 +36,5 @@ outputs/*
 # OS
 .DS_Store
 Thumbs.db
+
+
