@@ -11,9 +11,15 @@ env/
 
 # Dataset - keep large raw data out of Git
 dataset/raw_videos/*
+dataset/test_videos*
 dataset/frames/*
 dataset/annotations/*
 dataset/metadata/*
+dataset/negative_annotations*
+dataset/negative_candidates*
+dataset/negative_verified*
+dataset/peopleflow_yolo*
+dataset/annotation_backups*
 
 # Models
 models/*.pkl
