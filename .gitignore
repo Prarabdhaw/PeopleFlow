@@ -1,4 +1,3 @@
-
 # Python
 __pycache__/
 *.py[cod]
@@ -10,18 +9,18 @@ env/
 .ipynb_checkpoints/
 
 # Dataset - keep large raw data out of Git
-dataset/raw_videos/*
-dataset/test_videos*
-dataset/frames/*
-dataset/annotations/*
-dataset/metadata/*
-dataset/negative_annotations*
-dataset/negative_candidates*
-dataset/negative_verified*
-dataset/peopleflow_yolo*
-dataset/annotation_backups*
+dataset/raw_videos/
+dataset/test_videos/
+dataset/frames/
+dataset/annotations/
+dataset/metadata/
+dataset/negative_annotations/
+dataset/negative_candidates/
+dataset/negative_verified/
+dataset/peopleflow_yolo*/
+dataset/annotation_backups/
 
-# Models
+# Models - ignore downloaded/pretrained and generated weights
 models/*.pkl
 models/*.joblib
 models/*.pth
@@ -30,10 +29,11 @@ models/*.h5
 models/*.keras
 
 # Outputs
-outputs/*
+outputs/
 
 # Environment
 .env
+.env.*
 
 # IDE
 .vscode/
@@ -43,4 +43,5 @@ outputs/*
 .DS_Store
 Thumbs.db
 
-
+# Pretrained YOLO weights
+yolo11n.pt
